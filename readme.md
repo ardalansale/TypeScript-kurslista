@@ -1,4 +1,4 @@
-# Kursapp – TypeScript + Vite
+# DT208G – Laboration 1 - Kurslista
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-000?style=flat&logo=vite&logoColor=white)
