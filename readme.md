@@ -9,10 +9,9 @@ En webbapplikation för att hantera kurser.
 Byggd med TypeScript, Vite, DOM‑manipulation och localStorage.
 
 ## Publicerad webbplats
-https://DIN-LÄNK-HÄR
-
+https://dt208g-lab1-kurslista.netlify.app/
 ## GitHub‑repo
-https://github.com/DITT-NAMN/kursapp
+https://github.com/ardalansale/TypeScript-kurslista
 
 ## Funktionalitet
 - Lägg till och radera kurser
