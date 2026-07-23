@@ -1,0 +1,126 @@
+/* Baslayout */
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: #fafafa;
+  color: #222;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Rubrik */
+h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.3px;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+input, select {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #fff;
+}
+
+input:focus, select:focus {
+  border-color: #000;
+  outline: none;
+}
+
+/* Lägg till kurs-knapp */
+button[type="submit"] {
+  background: #000;
+  color: white;
+  padding: 0.9rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  transition: opacity 0.2s;
+}
+
+button[type="submit"] .iconify {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+button[type="submit"]:hover {
+  opacity: 0.8;
+}
+
+/* Kurslista */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  padding: 1rem 0;
+  border-bottom: 1px solid #e0e0e0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+li strong {
+  font-size: 1.05rem;
+}
+
+li a {
+  color: #000;
+  text-decoration: underline;
+  font-size: 0.95rem;
+}
+
+/* Radera-knapp */
+.delete-btn {
+  background: transparent;
+  color: #d32f2f;
+  border: none;
+  padding: 0.3rem 0;
+  cursor: pointer;
+  font-size: 0.9rem;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  transition: opacity 0.2s;
+}
+
+.delete-btn:hover {
+  opacity: 0.7;
+}
+
+.delete-btn .iconify {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* -- Responsiv -- */
+@media (min-width: 600px) {
+  li {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
